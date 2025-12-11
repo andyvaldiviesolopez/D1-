@@ -1,0 +1,74 @@
+body{
+    text-align: center;
+}
+
+#logo{
+    width:200px;
+    height:50px;
+}
+
+#testa{
+    border-top-color:#daa520;
+    border-top-style: solid;
+    background-color: #FAFAD2;
+    padding: 1px;
+    margin-bottom:30px;
+}
+
+#testa p{
+    color:#6495ED;   
+}
+
+#testa b{
+    color:#00008B;
+}
+
+.corpo{
+    margin-left:400px;
+    margin-right:400px;
+}
+
+#focaccia{
+    width: 100%;
+    height: 500px; 
+    border-radius: 30px;
+    box-shadow: 5px 5px rgba(0, 0, 0, 0.1);
+}
+
+.link{
+    border-left-style: solid;
+    border-left-color:#daa520;
+    padding-left:10px;
+    margin-bottom:50px;
+    margin-left:400px;
+    margin-right:400px;
+    text-align:left;
+}
+
+.link p{
+    color:orange;
+    margin-bottom:0px;
+}
+
+.titoli{
+    border-bottom: solid;
+    border-bottom-color:#87cefa;
+    margin-left:400px;
+    margin-right:400px; 
+}
+
+.titoli p{
+    text-align:left;
+    font-size : 1.3em;
+    font-style: verdana;
+}
+.prep{
+    margin-left:400px;
+    margin-right:400px;
+    text-align:left;
+}
+
+.prep li{
+    font-style: strong;
+    font-size: 1.2em;
+}
